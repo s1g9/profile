@@ -28,6 +28,18 @@
     .map((s) => `<article class="card"><h4>${esc(s.title)}</h4><p>${esc(s.body)}</p></article>`)
     .join("");
 
+  const f = p.freeProjects;
+  if (f) {
+    $("free-title").textContent = f.title;
+    $("free-body").textContent = f.body;
+    $("free-areas").innerHTML = f.areas
+      .map((a) => `<div class="free-area"><h4>${esc(a.name)}</h4><p>${esc(a.desc)}</p></div>`)
+      .join("");
+    $("free-cta").href = p.contact.calendar || mailto;
+  } else {
+    $("free-ai").hidden = true;
+  }
+
   $("projects-list").innerHTML = p.projects
     .map(
       (pr) => `<article class="card project">

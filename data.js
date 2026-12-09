@@ -5,7 +5,7 @@ window.PROFILE = {
   name: "Sahil Grover",
   headline: "Analytics Lead · Data Monetisation, ML & AI-assisted Analytics",
   tagline:
-    "9 years turning large-scale behavioural data into revenue: DaaS platforms, predictive models and AI-driven data pipelines. IIT Kharagpur. Available for part-time AI / ML / Data Science projects.",
+    "9 years turning large-scale behavioural data into revenue: DaaS platforms, predictive models and AI-driven data pipelines. IIT Kharagpur. Available for part-time AI / ML / Data Science projects, and taking on free GenAI projects (RAG, agents, AI workflows).",
   badge: "Top 40 Visionary Data Leader, Indian Startup Times 2024",
   location: "Gurugram, India · Working remotely with teams worldwide",
   availability: "Open to part-time projects · ~10–15 hrs/week",
@@ -25,10 +25,20 @@ window.PROFILE = {
     { value: "83%", label: "cut in BigQuery spend" },
   ],
 
+  freeProjects: {
+    title: "Taking on free AI projects",
+    body: "I'm building out my portfolio in applied GenAI and am ready to take on select projects free of charge. Bring a real problem and real data, and I'll help you ship a working solution.",
+    areas: [
+      { name: "RAG systems", desc: "Chat and search over your docs, tickets or data, with retrieval evaluation." },
+      { name: "Agent harnesses", desc: "Tool-using agents with guardrails, evals and observability around them." },
+      { name: "AI workflows", desc: "LLM-powered automation for reports, ETL, triage and back-office tasks." },
+    ],
+  },
+
   services: [
     {
-      title: "Data Monetisation & DaaS",
-      body: "Turn first-party app, session, location and intent data into sellable audience cohorts, programmatic segments and enrichment APIs, compliant with GDPR and DPDP.",
+      title: "GenAI: RAG, Agents & AI Workflows",
+      body: "Retrieval-augmented assistants, agent harnesses with tools and evals, and LLM workflows that automate real business processes end to end.",
     },
     {
       title: "Predictive & ML Models",

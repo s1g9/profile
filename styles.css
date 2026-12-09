@@ -78,6 +78,14 @@ section.wrap { padding-top: 56px; padding-bottom: 56px; }
 .skill-group h5 { margin: 0 0 8px; font-size: 14px; }
 .edu { margin-bottom: 14px; }
 
+/* free AI projects */
+.free-card { border: 1px solid #1f4d3c; border-radius: var(--radius); padding: 36px; background: radial-gradient(120% 140% at 0% 0%, #123a2c 0%, #0f1a17 45%, var(--surface) 100%); }
+.free-card h3 { font-size: 28px; margin: 0 0 8px; letter-spacing: -.02em; }
+.free-body { color: #c3c8d4; max-width: 680px; margin: 0 0 24px; }
+.free-area { background: rgba(11,13,18,.5); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+.free-area h4 { margin: 0 0 6px; color: var(--accent); }
+.free-area p { margin: 0; color: var(--muted); font-size: 15px; }
+
 /* contact */
 .checks { list-style: none; padding: 0; margin: 0 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 24px; }
 .checks li::before { content: "✓"; color: var(--accent); margin-right: 10px; font-weight: 700; }
