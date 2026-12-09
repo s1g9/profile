@@ -15,6 +15,10 @@
   $("footer-name").textContent = p.name;
   $("year").textContent = new Date().getFullYear();
   $("cta-email").href = p.contact.calendar || mailto;
+  if (p.contact.calendar) {
+    // Header button opens the booking page directly (falls back to #contact if no calendar is set)
+    Object.assign($("nav-book"), { href: p.contact.calendar, target: "_blank", rel: "noopener" });
+  }
   if (p.contact.resumePdf) {
     $("cta-cv").href = p.contact.resumePdf;
     $("cta-cv").hidden = false;

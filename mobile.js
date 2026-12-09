@@ -43,7 +43,7 @@
     const a = e.target.closest("a[href]");
     if (!a || typeof window.gtag !== "function") return;
     const href = a.getAttribute("href") || "";
-    const where = (a.closest("[data-track], section, header, footer") || {}).id || a.dataset.track || "page";
+    const where = a.dataset.track || (a.closest("section, footer") || {}).id || "page";
     if (href.includes("calendar.app.google")) gtag("event", "book_call_click", { cta_location: where });
     else if (href.startsWith("mailto:")) gtag("event", "email_click", { cta_location: where });
     else if (href.includes("linkedin.com")) gtag("event", "linkedin_click", { cta_location: where });
