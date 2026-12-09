@@ -35,6 +35,7 @@
     $("free-areas").innerHTML = f.areas
       .map((a) => `<div class="free-area"><h4>${esc(a.name)}</h4><p>${esc(a.desc)}</p></div>`)
       .join("");
+    $("free-note").textContent = f.note || "";
     $("free-cta").href = p.contact.calendar || mailto;
   } else {
     $("free-ai").hidden = true;

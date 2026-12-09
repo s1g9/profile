@@ -5,7 +5,7 @@ window.PROFILE = {
   name: "Sahil Grover",
   headline: "Analytics Lead · Data Monetisation, ML & AI-assisted Analytics",
   tagline:
-    "9 years turning large-scale behavioural data into revenue: DaaS platforms, predictive models and AI-driven data pipelines. IIT Kharagpur. Available for part-time AI / ML / Data Science projects, and taking on free GenAI projects (RAG, agents, AI workflows).",
+    "9 years turning large-scale behavioural data into revenue: DaaS platforms, predictive models and AI-driven data pipelines. IIT Kharagpur. Available for part-time AI / ML / Data Science projects, with free AI consulting on RAG, agents and AI workflows.",
   badge: "Top 40 Visionary Data Leader, Indian Startup Times 2024",
   location: "Gurugram, India · Working remotely with teams worldwide",
   availability: "Open to part-time projects · ~10–15 hrs/week",
@@ -26,13 +26,14 @@ window.PROFILE = {
   ],
 
   freeProjects: {
-    title: "Taking on free AI projects",
-    body: "I'm building out my portfolio in applied GenAI and am ready to take on select projects free of charge. Bring a real problem and real data, and I'll help you ship a working solution.",
+    title: "Free AI consulting",
+    body: "Not sure where AI fits, or whether your idea is feasible? I offer free consulting to assess the use case, recommend an approach and outline a delivery plan. If you decide to go ahead, I can build it with you as a paid project.",
     areas: [
-      { name: "RAG systems", desc: "Chat and search over your docs, tickets or data, with retrieval evaluation." },
-      { name: "Agent harnesses", desc: "Tool-using agents with guardrails, evals and observability around them." },
-      { name: "AI workflows", desc: "LLM-powered automation for reports, ETL, triage and back-office tasks." },
+      { name: "RAG systems", desc: "Is RAG right for your docs, tickets or data? Architecture, retrieval strategy and evaluation plan." },
+      { name: "Agent harnesses", desc: "Which tasks suit agents, plus the tools, guardrails, evals and monitoring they need." },
+      { name: "AI workflows", desc: "Where LLM automation saves real time in reporting, ETL, triage and back-office work." },
     ],
+    note: "Consulting is free. Building the solution is a paid engagement, scoped and quoted once we agree on the plan.",
   },
 
   services: [
@@ -172,6 +173,6 @@ window.PROFILE = {
     "Fixed-scope projects (2–8 weeks) or ongoing part-time retainers",
     "Async-first, with a weekly demo and written update",
     "NDA-friendly; I work inside your cloud and repo",
-    "Free 30-minute intro call to scope the problem",
+    "Free 30-minute intro call and AI consulting; builds are paid, scoped engagements",
   ],
 };
