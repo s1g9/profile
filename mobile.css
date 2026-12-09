@@ -33,7 +33,9 @@
   .project.m-acc h4 { margin: 0; }
   .project.m-acc .tags { margin-top: 12px; }
   .tl-item.m-acc:not(.open) ul { display: none; }
-  .tl-item.m-acc .tl-head { flex-direction: column; gap: 0; }
+  .tl-item.m-acc .tl-head { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; text-align: left; }
+  .tl-item.m-acc .tl-head > * { grid-column: 1; }
+  .tl-item.m-acc .tl-head::after { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
   .grid-3#projects-list { gap: 10px; }
 
   /* Back to top */
