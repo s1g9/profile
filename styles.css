@@ -83,6 +83,8 @@ section.wrap { padding-top: 56px; padding-bottom: 56px; }
 .free-card h3 { font-size: 28px; margin: 0 0 8px; letter-spacing: -.02em; }
 .free-body { color: #c3c8d4; max-width: 680px; margin: 0 0 24px; }
 .free-area { background: rgba(11,13,18,.5); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+.free-note { margin: 22px 0 0; color: #c3c8d4; font-size: 15px; }
+.free-note::before { content: "ℹ "; color: var(--accent); }
 .free-area h4 { margin: 0 0 6px; color: var(--accent); }
 .free-area p { margin: 0; color: var(--muted); font-size: 15px; }
 
