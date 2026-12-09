@@ -67,8 +67,8 @@
   $("engagement-list").innerHTML = p.engagement.map((x) => `<li>${esc(x)}</li>`).join("");
 
   const links = [
-    ["Email me", mailto, "btn"],
-    p.contact.calendar && ["Book a call", p.contact.calendar, "btn btn-ghost"],
+    p.contact.calendar && ["Book a 30-min intro call", p.contact.calendar, "btn"],
+    ["Email me", mailto, p.contact.calendar ? "btn btn-ghost" : "btn"],
     p.contact.linkedin && ["LinkedIn", p.contact.linkedin, "btn btn-ghost"],
     p.contact.github && ["GitHub", p.contact.github, "btn btn-ghost"],
   ].filter(Boolean);
