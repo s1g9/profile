@@ -27,10 +27,6 @@ window.PROFILE = {
 
   services: [
     {
-      title: "Data Monetisation & DaaS",
-      body: "Turn first-party app, session, location and intent data into sellable audience cohorts, programmatic segments and enrichment APIs, compliant with GDPR and DPDP.",
-    },
-    {
       title: "Predictive & ML Models",
       body: "Lead scoring, pricing, propensity and optimisation models (from GA/PSO to gradient boosting), built to plug straight into sales and product decisions.",
     },
