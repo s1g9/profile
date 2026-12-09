@@ -12,7 +12,7 @@ window.PROFILE = {
 
   contact: {
     email: "nav.sahilgrover@gmail.com",
-    linkedin: "", // add your LinkedIn URL to show the button
+    linkedin: "https://www.linkedin.com/in/s1g9",
     github: "https://github.com/s1g9",
     calendar: "", // optional: Calendly / Cal.com link
     resumePdf: "", // optional: e.g. "resume.pdf" (drop the file in this folder)
