@@ -37,20 +37,28 @@ window.PROFILE = {
 
   services: [
     {
-      title: "AI / ML Use Cases",
-      body: "Find where AI pays off in your business, then build it: RAG assistants, GenAI product features, classification and recommendation, from prototype to production.",
+      title: "GenAI: RAG, Agents & AI Workflows",
+      body: "Retrieval-augmented assistants, agent harnesses with tools and evals, and LLM workflows that automate real business processes end to end.",
     },
     {
-      title: "Data Science Modelling",
-      body: "Predictive models for pricing, lead scoring, propensity, churn and forecasting, plus optimisation and experiment design, tied to a business metric.",
+      title: "Predictive & ML Models",
+      body: "Lead scoring, pricing, propensity and optimisation models (from GA/PSO to gradient boosting), built to plug straight into sales and product decisions.",
     },
     {
-      title: "AI Automated Workflows (Agent Harness)",
-      body: "Tool-using agents with guardrails, evals and monitoring that automate pipelines, ETL, reporting and back-office work end to end.",
+      title: "AI-assisted Analytics Engineering",
+      body: "Ship SQL pipelines, ETL, data cleaning and automated reports in days, not weeks, using Claude Code and Copilot workflows I already run in production.",
     },
     {
-      title: "Agentic BI",
-      body: "AI analysts on top of your warehouse: ask questions in plain English, get trusted SQL, charts, automated insight reports and KPI anomaly alerts.",
+      title: "Data Platform & Cloud Cost Optimisation",
+      body: "Audit BigQuery / Redshift / Snowflake spend, restructure datasets and queries, tier cold storage and set up pipeline monitoring and alerting.",
+    },
+    {
+      title: "Growth & Product Analytics",
+      body: "Channel attribution, ROAS optimisation, funnel and clickstream analysis, and the dashboards and warehouse behind them.",
+    },
+    {
+      title: "Market & Trend Intelligence",
+      body: "Device-level behavioural signals turned into enterprise-grade market reports and trend analyses that win press and pipeline.",
     },
   ],
 
