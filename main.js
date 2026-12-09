@@ -11,6 +11,7 @@
   $("tagline").textContent = p.tagline;
   $("availability").textContent = p.availability;
   $("location").textContent = p.location;
+  $("badge").textContent = p.badge ? "★ " + p.badge : "";
   $("footer-name").textContent = p.name;
   $("year").textContent = new Date().getFullYear();
   $("cta-email").href = p.contact.calendar || mailto;
@@ -60,7 +61,7 @@
     .join("");
 
   $("education-list").innerHTML = p.education
-    .map((e) => `<div class="edu"><strong>${esc(e.degree)}</strong><br>${esc(e.school)} <span class="muted">· ${esc(e.period)}</span></div>`)
+    .map((e) => `<div class="edu"><strong>${esc(e.degree)}</strong><br>${esc(e.school)} <span class="muted">· ${esc(e.period)}</span>${e.note ? `<br><span class="muted">${esc(e.note)}</span>` : ""}</div>`)
     .join("");
 
   $("engagement-list").innerHTML = p.engagement.map((x) => `<li>${esc(x)}</li>`).join("");
